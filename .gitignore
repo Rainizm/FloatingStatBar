@@ -1,0 +1,9 @@
+*.blend1
+*.blend2
+__pycache__/
+renders/
+voices/
+music/
+*.mp4
+*.wav
+*.mp3
